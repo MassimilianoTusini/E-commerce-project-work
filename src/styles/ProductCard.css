@@ -1,0 +1,114 @@
+/* Contenitore della card prodotto */
+.product-card {
+    background-color: #fff3eb;
+    border-radius: 18px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    width: 230px;
+    height: 520px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.256);
+}
+
+.product-card:hover {
+    transform: scale(1.04);
+    z-index: 10;
+}
+
+/* Per quando ci sarà l'immagine vera */
+.product-card-image-wrapper {
+    width: 100%;
+    height: 180px;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    background: #f3f3f3;
+}
+
+.product-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Titolo (nome del prodotto) */
+.product-card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* Testo descrizione */
+.product-card-description {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Prezzo in evidenza */
+.product-card-price {
+    margin-top: 24px;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 1.5rem;
+}
+
+/* CONTENITORE PREZZO + BOTTONI */
+.card-bottom-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+/* CONTENITORE BOTTONI */
+.card-action-row {
+    display: flex;
+    gap: 8px;
+}
+
+/* BOTTONI */
+.card-action-row button {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s ease;
+}
+
+.card-action-row button:hover {
+    transform: scale(1.12);
+    background: #ffe0cc;
+}
+
+/* ICONA WISHLIST */
+.wishlist-icon {
+    font-size: 18px;
+    color: #444;
+}
+
+.wishlist-icon.active {
+    color: #ff4d6d;
+}
+
+/* ICONA CARRELLO */
+.cart-icon {
+    font-size: 18px;
+    color: #444;
+}

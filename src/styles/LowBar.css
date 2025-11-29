@@ -1,0 +1,38 @@
+.lowbar-flex {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.lowbar-banner {
+  background: #FFE9D6; /* Beige molto morbido */
+  color: #663B2F; /* Marrone caldo */
+  padding: 10px 22px;
+  border: 1px solid #FFBC8C; /* Arancione tenue */
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+
+  /* Animazione leggera */
+  animation: lowbar-fade 0.5s ease-out;
+}
+
+@keyframes lowbar-fade {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hover leggerissimo */
+.lowbar-banner:hover {
+  background: #FFE1C8;
+  border-color: #FFB278;
+}
